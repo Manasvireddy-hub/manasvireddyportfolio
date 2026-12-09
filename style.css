@@ -19,6 +19,10 @@
     --border: #2a2a2a;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     font-family: 'Poppins', sans-serif;
     background: var(--bg);
@@ -31,12 +35,15 @@ body {
 header {
     padding: 25px 10%;
     border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    position: relative;
+    z-index: 100;
 }
 
 nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    position: relative;
 }
 
 .logo {
@@ -45,21 +52,91 @@ nav {
     color: white;
 }
 
+.menu-toggle {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: #160b24;
+    border: 1px solid rgba(167, 139, 250, 0.3);
+    cursor: pointer;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.menu-toggle:hover {
+    border-color: var(--accent);
+    box-shadow: 0 0 16px rgba(124, 58, 237, 0.35);
+}
+
+.menu-toggle span {
+    display: block;
+    width: 20px;
+    height: 2px;
+    background: #e9d5ff;
+    border-radius: 2px;
+    transition: transform 0.25s ease, opacity 0.2s ease;
+}
+
+.menu-toggle.active span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+}
+
+.menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-toggle.active span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+}
+
 .nav-links {
-    display: flex;
+    position: absolute;
+    top: calc(100% + 14px);
+    right: 0;
+    min-width: 220px;
     list-style: none;
-    gap: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 10px;
+    border-radius: 12px;
+    background: rgba(20, 11, 36, 0.96);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(167, 139, 250, 0.25);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-8px);
+    pointer-events: none;
+    transition: opacity 0.22s ease, transform 0.22s ease, visibility 0.22s ease;
+    z-index: 1000;
+}
+
+.nav-links.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    pointer-events: auto;
 }
 
 .nav-links a {
+    display: block;
+    padding: 10px 14px;
+    border-radius: 8px;
     text-decoration: none;
-    color: white;
+    color: var(--text);
+    font-size: 0.95rem;
     font-weight: 500;
-    transition: 0.3s;
+    transition: background 0.2s ease, color 0.2s ease;
 }
 
 .nav-links a:hover {
-    color: #9f67ff;
+    background: rgba(124, 58, 237, 0.16);
+    color: var(--accent-light);
 }
 
 /* Hero */
@@ -552,16 +629,21 @@ nav {
     .contact h2 {
         font-size: 2.5rem;
     }
-
-    .nav-links {
-        gap: 20px;
-        font-size: 14px;
-        flex-wrap: wrap;
-        justify-content: center;
-    }
 }
 
 @media (max-width: 600px) {
+    header {
+        padding: 20px 6%;
+    }
+
+    .logo {
+        font-size: 1.5rem;
+    }
+
+    .nav-links {
+        width: min(240px, 100%);
+    }
+
     .about,
     .skills,
     .internships,
