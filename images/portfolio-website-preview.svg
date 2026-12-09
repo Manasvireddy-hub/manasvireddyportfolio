@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0514"/>
+      <stop offset="100%" stop-color="#150a28"/>
+    </linearGradient>
+    <linearGradient id="ctaGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <radialGradient id="heroGlow" cx="72%" cy="44%" r="42%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.32"/>
+      <stop offset="60%" stop-color="#06b6d4" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0b0514" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect width="800" height="450" fill="url(#heroGlow)"/>
+
+  <!-- Navbar -->
+  <rect x="0" y="0" width="800" height="52" fill="#0f071c" stroke="#271a42" stroke-width="1"/>
+  <text x="42" y="31" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Manasvi</text>
+  <text x="102" y="31" fill="#a78bfa" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">| Portfolio</text>
+
+  <rect x="420" y="23" width="38" height="6" rx="3" fill="#cbd5e1" opacity="0.65"/>
+  <rect x="472" y="23" width="36" height="6" rx="3" fill="#cbd5e1" opacity="0.65"/>
+  <rect x="522" y="23" width="46" height="6" rx="3" fill="#cbd5e1" opacity="0.65"/>
+  <rect x="582" y="23" width="44" height="6" rx="3" fill="#cbd5e1" opacity="0.65"/>
+
+  <rect x="650" y="14" width="110" height="24" rx="12" fill="url(#ctaGrad)"/>
+  <text x="705" y="30" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700">Contact Me</text>
+
+  <!-- Left Hero Content -->
+  <rect x="42" y="88" width="136" height="22" rx="11" fill="#1d1136" stroke="#7c3aed" stroke-width="1"/>
+  <text x="110" y="103" text-anchor="middle" fill="#c4b5fd" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600">Full Stack Developer</text>
+
+  <text x="42" y="146" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="800">Crafting Modern</text>
+  <text x="42" y="178" fill="#a78bfa" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="800">Full-Stack Apps</text>
+
+  <rect x="42" y="198" width="330" height="7" rx="3.5" fill="#94a3b8" opacity="0.6"/>
+  <rect x="42" y="213" width="270" height="7" rx="3.5" fill="#94a3b8" opacity="0.45"/>
+
+  <!-- CTA Buttons -->
+  <rect x="42" y="240" width="114" height="32" rx="16" fill="url(#ctaGrad)"/>
+  <text x="99" y="260" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">View My Work</text>
+
+  <rect x="168" y="240" width="114" height="32" rx="16" fill="#160d29" stroke="#5b3ea8" stroke-width="1"/>
+  <text x="225" y="260" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">Get in Touch</text>
+
+  <!-- Tech Stack Badges -->
+  <rect x="42" y="294" width="60" height="22" rx="6" fill="#180f2e" stroke="#2f2152" stroke-width="1"/>
+  <text x="72" y="309" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600">React.js</text>
+
+  <rect x="110" y="294" width="60" height="22" rx="6" fill="#180f2e" stroke="#2f2152" stroke-width="1"/>
+  <text x="140" y="309" text-anchor="middle" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600">Node.js</text>
+
+  <rect x="178" y="294" width="56" height="22" rx="6" fill="#180f2e" stroke="#2f2152" stroke-width="1"/>
+  <text x="206" y="309" text-anchor="middle" fill="#c4b5fd" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600">Python</text>
+
+  <rect x="242" y="294" width="56" height="22" rx="6" fill="#180f2e" stroke="#2f2152" stroke-width="1"/>
+  <text x="270" y="309" text-anchor="middle" fill="#f9a8d4" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600">MySQL</text>
+
+  <!-- Right Glassmorphic Visual Card -->
+  <rect x="444" y="88" width="314" height="224" rx="16" fill="#150c29" stroke="#3c2866" stroke-width="1.2"/>
+  <circle cx="468" cy="110" r="5" fill="#f43f5e"/>
+  <circle cx="484" cy="110" r="5" fill="#f59e0b"/>
+  <circle cx="500" cy="110" r="5" fill="#10b981"/>
+
+  <!-- Abstract Network Nodes Inside Preview -->
+  <line x1="510" y1="168" x2="600" y2="146" stroke="#7c3aed" stroke-width="1.5" opacity="0.6"/>
+  <line x1="600" y1="146" x2="692" y2="184" stroke="#38bdf8" stroke-width="1.5" opacity="0.6"/>
+  <line x1="510" y1="168" x2="574" y2="238" stroke="#ec4899" stroke-width="1.5" opacity="0.6"/>
+  <line x1="574" y1="238" x2="692" y2="184" stroke="#a78bfa" stroke-width="1.5" opacity="0.6"/>
+  <line x1="600" y1="146" x2="574" y2="238" stroke="#7c3aed" stroke-width="1.2" opacity="0.45"/>
+
+  <circle cx="510" cy="168" r="14" fill="#231445" stroke="#a78bfa" stroke-width="1.5"/>
+  <circle cx="600" cy="146" r="18" fill="#1e1942" stroke="#38bdf8" stroke-width="1.5"/>
+  <circle cx="692" cy="184" r="15" fill="#2c143d" stroke="#f472b6" stroke-width="1.5"/>
+  <circle cx="574" cy="238" r="13" fill="#231445" stroke="#7c3aed" stroke-width="1.5"/>
+
+  <rect x="466" y="274" width="270" height="22" rx="6" fill="#1c1136" stroke="#2f2152" stroke-width="1"/>
+  <rect x="478" y="282" width="140" height="6" rx="3" fill="#a78bfa" opacity="0.7"/>
+
+  <!-- Bottom Featured Projects Peek -->
+  <text x="42" y="356" fill="#f1f5f9" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Featured Projects</text>
+  <rect x="42" y="364" width="54" height="3" rx="1.5" fill="#7c3aed"/>
+
+  <rect x="42" y="378" width="224" height="58" rx="10" fill="#150c29" stroke="#2e204b" stroke-width="1"/>
+  <rect x="58" y="394" width="110" height="7" rx="3.5" fill="#f1f5f9" opacity="0.8"/>
+  <rect x="58" y="410" width="170" height="6" rx="3" fill="#94a3b8" opacity="0.45"/>
+
+  <rect x="288" y="378" width="224" height="58" rx="10" fill="#150c29" stroke="#2e204b" stroke-width="1"/>
+  <rect x="304" y="394" width="120" height="7" rx="3.5" fill="#f1f5f9" opacity="0.8"/>
+  <rect x="304" y="410" width="160" height="6" rx="3" fill="#94a3b8" opacity="0.45"/>
+
+  <rect x="534" y="378" width="224" height="58" rx="10" fill="#150c29" stroke="#2e204b" stroke-width="1"/>
+  <rect x="550" y="394" width="130" height="7" rx="3.5" fill="#f1f5f9" opacity="0.8"/>
+  <rect x="550" y="410" width="150" height="6" rx="3" fill="#94a3b8" opacity="0.45"/>
+</svg>
